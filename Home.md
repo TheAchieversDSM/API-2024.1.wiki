@@ -2,5 +2,5 @@
 
 > 🔗 Links das páginas do Wiki
 > <ul>
-> <li>Sprint 1: acesse aqui!</li>
+> <li>Sprint 1: <a href="https://github.com/TheAchieversDSM/API-2024.1/wiki/API%E2%80%902024.1-Sprint--1">acesse aqui!</a></li>
 > </ul>
